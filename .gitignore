@@ -1,0 +1,19 @@
+# 환경·비밀 정보
+.env
+*.key
+*_key.json
+# 파이썬·주피터
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+
+# DART 원자료·가공 데이터 (용량 큼)
+*.csv
+!images/*.csv
+*.pkl
+*.xls
+*.xlsx
+cache/
+raw_data/
